@@ -7,4 +7,12 @@ Interface inicial do iVProgH
 
 Os cinco botões da interface principal e a área cinza inferior seguindo a ordem em que aparecem, de cima para baixo, são explicados abaixo:
 
-![](http://www.matematica.br/ivprogh5/manual/imagens/botao_avaliar.png) Este botão deve ser utilizado para avaliar o código resposta a um exercício; 
+<p align="center">
+<table><tr><td>Teste</td><td>Teste 2</td></tr></table>
+</p>
+
+| Botão  | Função |
+| ------------- | ------------- |
+| ![](http://www.matematica.br/ivprogh5/manual/imagens/botao_avaliar.png)  | Este botão deve ser utilizado para avaliar o código resposta a um exercício; 
+  |
+| Content Cell  | Content Cell  |
