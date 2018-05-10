@@ -21,7 +21,7 @@ _Representação em "Portugol":_ se (a < b) faça CMD1; senão CMD2. Se a for es
 _Representação em C:_ if (a < b) CMD1; else CMD2;. Sendo CMD1 e CMD2 qualquer comando válido de C. 
 
 <p align="center">
-<img src="https://im.ezgif.com/tmp/ezgif-1-c73a2e8f28.gif" />
+<img src="https://im.ezgif.com/tmp/ezgif-1-c73a2e8f28.gif" width='80%' />
 </p>
 
 **Atenção:** a decisão (execução do comando) ocorre durante sua execução, com os valores desse contexto. Durante a execução, a condição é avaliada, se resultar em verdadeiro, o comando subordinado ao "se" será executado, senão será executado o comando sob o "senão". Pode-se deixar qualquer um deles vazio. 
