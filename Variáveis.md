@@ -2,3 +2,8 @@ Em qualquer ambiente para codificação de algoritmos, as variáveis são utiliz
 
 ## Sobre a criação de variáveis
 No iVProgH, para criar uma nova variável deve-se utilizar o botão ![](http://www.matematica.br/ivprogh5/manual/imagens/botao_variaveis.png)
+
+<div style="border: 1px solid red;">
+  <img style="vertical-align:middle" src="https://placehold.it/60x60">
+  <span style="vertical-align:middle">Works.</span>
+</div>
