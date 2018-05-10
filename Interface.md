@@ -5,4 +5,6 @@ Com uma interface simples, incluindo poucos ícones, é possível elaborar algor
 Interface inicial do iVProgH
 </p>
 
-Os cinco botões da interface principal e a área cinza inferior seguindo a ordem em que aparecem, de cima para baixo, são explicados abaixo.
+Os cinco botões da interface principal e a área cinza inferior seguindo a ordem em que aparecem, de cima para baixo, são explicados abaixo:
+
+![](http://www.matematica.br/ivprogh5/manual/imagens/botao_avaliar.png) Este botão deve ser utilizado para avaliar o código resposta a um exercício; 
