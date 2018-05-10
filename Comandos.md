@@ -38,3 +38,15 @@ _Representação em C:_ for (i=0; i < N; i++) { CMD1; ...; CMK; }.
 </p>
 
 Observe na imagem acima, que é possível repetir os comandos uma quantidade fixa de vezes ou o valor de uma variável. É possível ainda que o usuário selecione uma variável para ser incrementada a cada iteração da repetição.
+
+## Enquanto verdadeiro
+
+Outro comando de repetição, repetindo enquanto a condição for verdadeira.
+
+
+_Representação em "Portugol":_ enquanto (CONDICAO) { CMD1; ...; CMK; }. <br>
+_Representação em C:_ while (CONDICAO) { CMD1; ...; CMK; }. 
+
+<p align="center">
+<img src="http://www.matematica.br/ivprogh5/manual/imagens/com_enquanto_1.png" />
+</p>
