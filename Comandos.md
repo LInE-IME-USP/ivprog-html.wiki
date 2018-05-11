@@ -74,5 +74,5 @@ _Representação em "Portugol":_ escreva(x);. Escreva no dispositivo de saída p
 _Representação em C:_ printf("%d\n", x);. 
 
 <p align="center">
-<img src="https://im.ezgif.com/tmp/ezgif-1-8bda33d626.gif" />
+<img src="https://image.ibb.co/k7tgkd/escrita.gif" />
 </p>
