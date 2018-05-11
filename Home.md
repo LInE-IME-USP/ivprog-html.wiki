@@ -2,5 +2,5 @@ O iVProgH é mais um sistema educacional livre desenvolvido pelo [Laboratório d
 Esses sistemas foram desenhados a partir de um modelo visual para programação, podendo ser utilizado desde o segundo ciclo do Ensino Fundamental.
 
 <p align="center">
-<img src="https://im.ezgif.com/tmp/ezgif-1-9c5fdaeb6d.gif" />
+<img src="https://image.ibb.co/nt2kBJ/tela_principal.gif" />
 </p>
