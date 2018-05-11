@@ -11,5 +11,5 @@ Criação do conjunto de entradas e saídas esperadas.<br>
 
 <p align="center">
 Resolução da atividade.<br>
-<img src="https://preview.ibb.co/cJ6C8y/resolvendo_atividade_quadrado.gif" />
+<img src="https://image.ibb.co/hZTg1J/resolvendo_atividade_quadrado.gif" />
 </p>
