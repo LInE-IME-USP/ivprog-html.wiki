@@ -10,7 +10,7 @@ _Representação em "Portugol":_ x = x * x + x + 1;. Variável x receberá o val
 _Representação em C:_ x = x * x + x + 1;. 
 
 <p align="center">
-<img src="https://im.ezgif.com/tmp/ezgif-1-619ebd4539.gif" />
+<img src="https://image.ibb.co/nAUyWJ/atribuicao.gif" />
 </p>
 
 ## Se verdadeiro então
@@ -21,7 +21,7 @@ _Representação em "Portugol":_ se (a < b) faça CMD1; senão CMD2. Se a for es
 _Representação em C:_ if (a < b) CMD1; else CMD2;. Sendo CMD1 e CMD2 qualquer comando válido de C. 
 
 <p align="center">
-<img src="https://im.ezgif.com/tmp/ezgif-1-c73a2e8f28.gif" />
+<img src="https://image.ibb.co/duJiWJ/se_verdadeiro.gif" />
 </p>
 
 **Atenção:** a decisão (execução do comando) ocorre durante sua execução, com os valores desse contexto. Durante a execução, a condição é avaliada, se resultar em verdadeiro, o comando subordinado ao "se" será executado, senão será executado o comando sob o "senão". Pode-se deixar qualquer um deles vazio. 
@@ -34,7 +34,7 @@ _Representação em "Portugol":_ repetir N vezes { CMD1; ...; CMK; }.<br>
 _Representação em C:_ for (i=0; i < N; i++) { CMD1; ...; CMK; }. 
 
 <p align="center">
-<img src="https://im.ezgif.com/tmp/ezgif-1-258eeb92c5.gif" />
+<img src="https://image.ibb.co/icpe5d/repita_n_vezes.gif" />
 </p>
 
 Observe na imagem acima, que é possível repetir os comandos uma quantidade fixa de vezes ou o valor de uma variável. É possível ainda que o usuário selecione uma variável para ser incrementada a cada iteração da repetição.
@@ -48,7 +48,7 @@ _Representação em "Portugol":_ enquanto (CONDICAO) { CMD1; ...; CMK; }. <br>
 _Representação em C:_ while (CONDICAO) { CMD1; ...; CMK; }. 
 
 <p align="center">
-<img src="https://im.ezgif.com/tmp/ezgif-1-1c7c7f36ae.gif" />
+<img src="https://image.ibb.co/cd1LBJ/enquanto_verdadeiro.gif" />
 </p>
 
 Nesse comando, o bloco subordinando será repetido até que a condição de entrada deixe de ser verdadeira. 
@@ -62,7 +62,7 @@ _Representação em "Portugol":_ leia(x);. Ler um valor e armazenar em x.<br>
 _Representação em C:_ scanf("%d", &x);. 
 
 <p align="center">
-<img src="https://im.ezgif.com/tmp/ezgif-1-bb8e68bd57.gif" />
+<img src="https://image.ibb.co/cdovdy/leitura.gif" />
 </p>
 
 ## Escrita de dados
