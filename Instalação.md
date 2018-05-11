@@ -16,7 +16,9 @@ Para incluir o iVProg em páginas Web, proceda os passos abaixo:
 
 2. Inclua-o em seu diretório Web e em seguida, insira o seguinte código HTML em sua página:
 
-`<iframe frameborder="0" name="iLM"
-  src="main.html?lang=pt_br&iLM_PARAM_Assignment=[./exerc/exerc_ivprogh5_somar2inteiros_digitados.ivph]&iLM_PARAM_SendAnswer=true"
-  style="width: 800px; height: 600px;"  id="iLM">
- </iframe>`
+`<iframe frameborder="0" name="iLM"`
+  `src="main.html?lang=pt_br&iLM_PARAM_Assignment=[./exerc/exerc_ivprogh5_somar2inteiros_digitados.ivph]&iLM_PARAM_SendAnswer=true"`
+  `style="width: 800px; height: 600px;"  id="iLM">`
+ `</iframe>`
+
+O parâmetro `iLM_PARAM_Assignment` deve ser informado, passando o endereço do arquivo atividade.
